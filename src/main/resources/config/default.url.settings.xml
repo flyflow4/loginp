@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+
+    <!-- 기본 페이지 요청 -->
+    <entry key="url.index.page">/</entry>
+    <!-- 로그인 페이지 요청 -->
+    <entry key="url.login.page">/login</entry>
+    <!-- 회원가입 페이지 요청 -->
+    <entry key="url.sign.page">/sign</entry>
+    <!-- 회원가입 요청 -->
+    <entry key="url.sign.add">/sign/add</entry>
+
+
+</properties>
